@@ -1,0 +1,132 @@
+﻿SCAN_UTC=2026-12-11T14:40:28.3387933Z
+LIMIT_MAX_FILES=25000 (HIT=False)
+LIMIT_MAX_TOTAL_BYTES=2684354560 (HIT=False)
+DISCOVERED_FILES=12053 | SCANNED_FILES=12053 | SKIPPED_OVER_LIMIT=0
+DISCOVERED_BYTES=1149325701 | SCANNED_BYTES=1149325701
+
+--- [VERIFIED FORMAT HEADER / UNKNOWN INTERNAL IMPLEMENTATION] COMPILED, ENCRYPTED, OR OPAQUE APP FILES ---
+OPAQUE_OR_COMPILED | 147398 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 C1 00 3B 00 DD 01 84 05] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\chrome_100_percent.pak
+OPAQUE_OR_COMPILED | 219772 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 C1 00 3B 00 DD 01 84 05] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\chrome_200_percent.pak
+OPAQUE_OR_COMPILED | 4916728 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\d3dcompiler_47.dll
+OPAQUE_OR_COMPILED | 2987792 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\ffmpeg.dll
+OPAQUE_OR_COMPILED | 10464144 bytes | OPAQUE_OR_OTHER_BINARY [90 00 DA 27 14 00 00 00 00 00 02 00 43 6D 6E 44] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\icudtl.dat
+OPAQUE_OR_COMPILED | 502032 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\libEGL.dll
+OPAQUE_OR_COMPILED | 8121616 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\libGLESv2.dll
+OPAQUE_OR_COMPILED | 5801405 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 FF 05 06 00 66 00 24 24] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources.pak
+OPAQUE_OR_COMPILED | 320614 bytes | OPAQUE_OR_OTHER_BINARY [01 00 00 00 01 00 00 00 CB 46 D2 D7 A2 DF 38 0A] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\snapshot_blob.bin
+OPAQUE_OR_COMPILED | 190585616 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\Stonic AI.exe
+OPAQUE_OR_COMPILED | 192528 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\Uninstall Stonic AI.exe
+OPAQUE_OR_COMPILED | 693457 bytes | OPAQUE_OR_OTHER_BINARY [03 00 00 00 01 00 00 00 F3 18 C9 49 26 5E 72 1A] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\v8_context_snapshot.bin
+OPAQUE_OR_COMPILED | 5517584 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\vk_swiftshader.dll
+OPAQUE_OR_COMPILED | 908560 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\vulkan-1.dll
+OPAQUE_OR_COMPILED | 191573065 bytes | OPAQUE_OR_OTHER_BINARY [04 00 00 00 9C 8B 0E 00 98 8B 0E 00 94 8B 0E 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\app.asar
+OPAQUE_OR_COMPILED | 118544 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\elevate.exe
+OPAQUE_OR_COMPILED | 33040 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\swap-helper.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\cffi-gen-src.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\distro.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\dotenv.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\f2py.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\fastapi.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\httpx.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\httpx2.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\idna.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\jsonschema.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\markdown_py.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\mcp.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\normalizer.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\numpy-config.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\onnxruntime_test.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\pc.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\pyav.exe
+OPAQUE_OR_COMPILED | 273168 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\python.exe
+OPAQUE_OR_COMPILED | 260880 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\pythonw.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\pywin32_postinstall.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\pywin32_testall.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\uvicorn.exe
+OPAQUE_OR_COMPILED | 57104 bytes | WINDOWS_PE_MZ [4D 5A 78 00 01 00 00 00 04 00 00 00 00 00 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\voice-runtime\venv\Scripts\websockets.exe
+OPAQUE_OR_COMPILED | 643512 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\msvcp140.dll
+OPAQUE_OR_COMPILED | 35768 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\msvcp140_1.dll
+OPAQUE_OR_COMPILED | 274872 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\msvcp140_2.dll
+OPAQUE_OR_COMPILED | 57792 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\msvcp140_atomic_wait.dll
+OPAQUE_OR_COMPILED | 31160 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\msvcp140_codecvt_ids.dll
+OPAQUE_OR_COMPILED | 102672 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\python.exe
+OPAQUE_OR_COMPILED | 66320 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\python3.dll
+OPAQUE_OR_COMPILED | 5853968 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\python311.dll
+OPAQUE_OR_COMPILED | 101136 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\pythonw.exe
+OPAQUE_OR_COMPILED | 124544 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\vcruntime140.dll
+OPAQUE_OR_COMPILED | 49792 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\vcruntime140_1.dll
+OPAQUE_OR_COMPILED | 273168 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\venv\scripts\nt\python.exe
+OPAQUE_OR_COMPILED | 260880 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\venv\scripts\nt\pythonw.exe
+OPAQUE_OR_COMPILED | 64272 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_asyncio.pyd
+OPAQUE_OR_COMPILED | 83728 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_bz2.pyd
+OPAQUE_OR_COMPILED | 130320 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_ctypes.pyd
+OPAQUE_OR_COMPILED | 36112 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_ctypes_test.pyd
+OPAQUE_OR_COMPILED | 255760 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_decimal.pyd
+OPAQUE_OR_COMPILED | 127760 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_elementtree.pyd
+OPAQUE_OR_COMPILED | 64784 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_hashlib.pyd
+OPAQUE_OR_COMPILED | 163600 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_lzma.pyd
+OPAQUE_OR_COMPILED | 44304 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_msi.pyd
+OPAQUE_OR_COMPILED | 33552 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_multiprocessing.pyd
+OPAQUE_OR_COMPILED | 50448 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_overlapped.pyd
+OPAQUE_OR_COMPILED | 31504 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_queue.pyd
+OPAQUE_OR_COMPILED | 78608 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_socket.pyd
+OPAQUE_OR_COMPILED | 120592 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_sqlite3.pyd
+OPAQUE_OR_COMPILED | 177936 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_ssl.pyd
+OPAQUE_OR_COMPILED | 54544 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testbuffer.pyd
+OPAQUE_OR_COMPILED | 146704 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testcapi.pyd
+OPAQUE_OR_COMPILED | 25872 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testconsole.pyd
+OPAQUE_OR_COMPILED | 24336 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testimportmultiple.pyd
+OPAQUE_OR_COMPILED | 39184 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testinternalcapi.pyd
+OPAQUE_OR_COMPILED | 37648 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_testmultiphase.pyd
+OPAQUE_OR_COMPILED | 64272 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_tkinter.pyd
+OPAQUE_OR_COMPILED | 24848 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_uuid.pyd
+OPAQUE_OR_COMPILED | 44816 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_zoneinfo.pyd
+OPAQUE_OR_COMPILED | 7997712 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\libcrypto-3-x64.dll
+OPAQUE_OR_COMPILED | 39184 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\libffi-8.dll
+OPAQUE_OR_COMPILED | 1592592 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\libssl-3-x64.dll
+OPAQUE_OR_COMPILED | 214288 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\pyexpat.pyd
+OPAQUE_OR_COMPILED | 29968 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\select.pyd
+OPAQUE_OR_COMPILED | 1618704 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\sqlite3.dll
+OPAQUE_OR_COMPILED | 1870096 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\tcl86t.dll
+OPAQUE_OR_COMPILED | 1545488 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\tk86t.dll
+OPAQUE_OR_COMPILED | 1139984 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\unicodedata.pyd
+OPAQUE_OR_COMPILED | 30480 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\winsound.pyd
+OPAQUE_OR_COMPILED | 65304 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_asyncio.pyd
+OPAQUE_OR_COMPILED | 84760 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_bz2.pyd
+OPAQUE_OR_COMPILED | 124696 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_ctypes.pyd
+OPAQUE_OR_COMPILED | 255768 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_decimal.pyd
+OPAQUE_OR_COMPILED | 128792 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_elementtree.pyd
+OPAQUE_OR_COMPILED | 65304 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_hashlib.pyd
+OPAQUE_OR_COMPILED | 159512 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_lzma.pyd
+OPAQUE_OR_COMPILED | 44824 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_msi.pyd
+OPAQUE_OR_COMPILED | 34584 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_multiprocessing.pyd
+OPAQUE_OR_COMPILED | 51480 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_overlapped.pyd
+OPAQUE_OR_COMPILED | 32024 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_queue.pyd
+OPAQUE_OR_COMPILED | 79640 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_socket.pyd
+OPAQUE_OR_COMPILED | 120600 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_sqlite3.pyd
+OPAQUE_OR_COMPILED | 178456 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_ssl.pyd
+OPAQUE_OR_COMPILED | 25368 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_uuid.pyd
+OPAQUE_OR_COMPILED | 45848 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_zoneinfo.pyd
+OPAQUE_OR_COMPILED | 5191960 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\libcrypto-3.dll
+OPAQUE_OR_COMPILED | 39696 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\libffi-8.dll
+OPAQUE_OR_COMPILED | 787224 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\libssl-3.dll
+OPAQUE_OR_COMPILED | 199448 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\pyexpat.pyd
+OPAQUE_OR_COMPILED | 103192 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\python.exe
+OPAQUE_OR_COMPILED | 67352 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\python3.dll
+OPAQUE_OR_COMPILED | 5800216 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\python311.dll
+OPAQUE_OR_COMPILED | 101656 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\pythonw.exe
+OPAQUE_OR_COMPILED | 30488 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\select.pyd
+OPAQUE_OR_COMPILED | 1540888 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\sqlite3.dll
+OPAQUE_OR_COMPILED | 1140504 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\unicodedata.pyd
+OPAQUE_OR_COMPILED | 119192 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\vcruntime140.dll
+OPAQUE_OR_COMPILED | 49528 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\vcruntime140_1.dll
+OPAQUE_OR_COMPILED | 31512 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\winsound.pyd
+OPAQUE_OR_COMPILED | 119432 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\Scripts\sprc.exe
+OPAQUE_OR_COMPILED | 967938 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 0D 29 02 08 65 00 68 16] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\locales\ar.pak
+OPAQUE_OR_COMPILED | 496743 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 AD 29 62 07 65 00 A8 17] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\locales\en-GB.pak
+OPAQUE_OR_COMPILED | 501514 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 F7 29 18 07 65 00 3C 18] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\locales\en-US.pak
+OPAQUE_OR_COMPILED | 1352368 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 02 29 0D 08 65 00 52 16] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\locales\hi.pak
+OPAQUE_OR_COMPILED | 893135 bytes | OPAQUE_OR_OTHER_BINARY [05 00 00 00 01 00 00 00 3F 29 D0 07 65 00 CC 16] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\locales\ur.pak
+
+--- [UNKNOWN / INACCESSIBLE ITEMS ENCOUNTERED] ---
+NONE_ENCOUNTERED_IN_SCANNED_ROOTS

@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "cacheTag": "cpython-311",
+  "magic": "a70d0d0a",
+  "invalidation": "unchecked-hash",
+  "python": "3.11.15",
+  "roots": [
+    "stonic-voice",
+    "voice-runtime/venv/Lib/site-packages",
+    "python-runtime/python/Lib"
+  ],
+  "budget": 155,
+  "compiled": 8896,
+  "skipped": {
+    "budget": 114,
+    "excluded": 6
+  },
+  "failed": 0,
+  "failures": [],
+  "seconds": 27.6,
+  "verified": {
+    "loaded": 4477,
+    "fromBytecode": 4390,
+    "longPath": 87,
+    "excluded": 0,
+    "missing": 0,
+    "missingExamples": [],
+    "importSeconds": 25.15
+  },
+  "builtAt": "2026-12-07T12:13:49.602Z"
+}

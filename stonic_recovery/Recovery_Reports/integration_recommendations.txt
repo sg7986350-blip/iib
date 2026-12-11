@@ -1,0 +1,2 @@
+﻿Status: Awaiting verified Stonic AI installation directory and read-only file/process scan results.
+Target: E:\Personal-AI-Agent\analysis\stonic-review\integration_recommendations.txt

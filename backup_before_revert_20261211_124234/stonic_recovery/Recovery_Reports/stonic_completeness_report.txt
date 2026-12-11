@@ -1,0 +1,37 @@
+﻿SCAN_UTC=2026-12-11T14:40:28.3387933Z
+=== COMPLETENESS SUMMARY (DISCOVERED VS SCANNED) ===
+VERIFIED_DISCOVERED_FILES=12053
+VERIFIED_SCANNED_FILES=12053
+VERIFIED_APP_SIDE_SCANNED_FILES=950
+VERIFIED_THIRD_PARTY_SCANNED_FILES=11103
+SKIPPED_OVER_LIMIT_FILES=0
+EXCLUDED_ITEMS_COUNT=8922
+INACCESSIBLE_ITEMS_COUNT=0
+HIT_MAX_FILES=False (Limit=25000)
+HIT_MAX_TOTAL_BYTES=False (Limit=2684354560)
+
+=== VERIFICATION TIER DEFINITIONS ===
+VERIFIED: Paths, sizes, file counts, timestamps, extensions, magic signatures (including SQLite format 3), and read-only schema counts when explicitly approved.
+PARTIALLY_VERIFIED: Static structural tokens in readable non-excluded files; indicates presence of terms/identifiers only, NOT runtime execution or feature functionality.
+UNKNOWN: Compiled (.exe/.dll/.pyd/.pyc) internals, encrypted/opaque (.enc/.bin) blobs, excluded folders, files skipped due to MaxFiles/MaxTotalBytes, and uninspected runtime states.
+
+=== EXCLUDED FOLDERS LIST ===
+EXCLUDED: C:\Users\ABC\AppData\Local\Google
+EXCLUDED: C:\Users\ABC\AppData\Local\Microsoft\Edge
+EXCLUDED: C:\Users\ABC\AppData\Local\Mozilla
+EXCLUDED: C:\Users\ABC\AppData\Local\BraveSoftware
+EXCLUDED: C:\Users\ABC\AppData\Local\Opera Software
+EXCLUDED: C:\Users\ABC\AppData\Local\Temp
+EXCLUDED: C:\Users\ABC\AppData\Roaming\Microsoft\Credentials
+EXCLUDED: C:\Users\ABC\AppData\Roaming\Microsoft\Protect
+EXCLUDED: C:\Users\ABC\AppData\Roaming\Mozilla
+EXCLUDED: C:\Users\ABC\AppData\Roaming\Google
+EXCLUDED: C:\Users\ABC\Documents
+EXCLUDED: C:\Users\ABC\Downloads
+EXCLUDED: C:\Users\ABC\Desktop
+EXCLUDED: C:\Users\ABC\Pictures
+EXCLUDED: C:\Users\ABC\Videos
+EXCLUDED: C:\Users\ABC\Music
+EXCLUDED: C:\Users\ABC\OneDrive
+
+=== OVER-LIMIT SKIPPED ITEMS (FIRST 100) ===

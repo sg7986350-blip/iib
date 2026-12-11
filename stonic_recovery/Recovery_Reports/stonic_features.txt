@@ -1,0 +1,417 @@
+﻿STONIC STRUCTURAL TOKEN REVIEW
+DISCLAIMER=Token presence is not proof of an active, functional, or executable feature.
+CLASSIFICATION=PARTIALLY_VERIFIED only
+MAX_READABLE_FILES=400
+MAX_FILE_BYTES=524288
+
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=FILE_OR_PERM
+PARTIALLY_VERIFIED | TOKENS=FILE_OR_PERM
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AI_MODEL_REF, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, VOICE_OR_SCREEN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB, TOOL_OR_PLUGIN, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB, TOOL_OR_PLUGIN, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=IPC_OR_BRIDGE, AI_MODEL_REF
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AI_MODEL_REF, AGENT_OR_TASK, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB, TOOL_OR_PLUGIN, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB, TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=AI_MODEL_REF, AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, VOICE_OR_SCREEN
+PARTIALLY_VERIFIED | TOKENS=FILE_OR_PERM
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, MEMORY_OR_KB, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB, TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB, TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=FILE_OR_PERM
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+PARTIALLY_VERIFIED | TOKENS=MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK
+PARTIALLY_VERIFIED | TOKENS=LOOPBACK_HOST, AGENT_OR_TASK, MEMORY_OR_KB
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK, TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=TOOL_OR_PLUGIN
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+PARTIALLY_VERIFIED | TOKENS=AGENT_OR_TASK
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+NO_MATCHING_TOKENS | One eligible file scanned; no structural token matched.
+
+SUMMARY
+Total eligible files=730
+Files actually scanned=400
+Files with matching tokens=131
+Files skipped because of size=2
+Files skipped because of scan limit=328
+Files not scanned for other reasons=0
+
+INTERPRETATION=No matching token means only that this scanner found no configured token in that file.
+INTERPRETATION=PARTIALLY_VERIFIED does not establish runtime behavior or working functionality.

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "done": true,
+  "at": "2026-12-11T17:33:21.208Z",
+  "attempts": 1,
+  "backup": "C:\\Users\\ABC\\AppData\\Roaming\\Stonic AI\\Memory\\u-40586e93d4ee4247be1eec294cb52b8c\\.old-memory-backup\\20261211-103321",
+  "copied": [
+    "stonic-data-MEMORY.md"
+  ],
+  "counts": {
+    "memories": 0,
+    "followUps": 0,
+    "conversationNotes": 0,
+    "extras": 0,
+    "duplicatesSkipped": 0,
+    "notesWritten": 0,
+    "notesFailed": 0
+  }
+}

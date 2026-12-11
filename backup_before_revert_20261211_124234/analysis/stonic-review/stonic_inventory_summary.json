@@ -1,0 +1,467 @@
+﻿{
+    "scan_utc":  "2026-12-11T14:40:28.3387933Z",
+    "completeness":  {
+                         "discovered_files":  12053,
+                         "scanned_files":  12053,
+                         "app_side_files":  950,
+                         "third_party_files":  11103,
+                         "discovered_bytes":  1149325701,
+                         "scanned_bytes":  1149325701,
+                         "skipped_over_limit":  0,
+                         "excluded_hits":  8922,
+                         "inaccessible_items":  0,
+                         "hit_max_files":  false,
+                         "hit_max_total_bytes":  false
+                     },
+    "excluded_folders":  [
+                             "C:\\Users\\ABC\\AppData\\Local\\Google",
+                             "C:\\Users\\ABC\\AppData\\Local\\Microsoft\\Edge",
+                             "C:\\Users\\ABC\\AppData\\Local\\Mozilla",
+                             "C:\\Users\\ABC\\AppData\\Local\\BraveSoftware",
+                             "C:\\Users\\ABC\\AppData\\Local\\Opera Software",
+                             "C:\\Users\\ABC\\AppData\\Local\\Temp",
+                             "C:\\Users\\ABC\\AppData\\Roaming\\Microsoft\\Credentials",
+                             "C:\\Users\\ABC\\AppData\\Roaming\\Microsoft\\Protect",
+                             "C:\\Users\\ABC\\AppData\\Roaming\\Mozilla",
+                             "C:\\Users\\ABC\\AppData\\Roaming\\Google",
+                             "C:\\Users\\ABC\\Documents",
+                             "C:\\Users\\ABC\\Downloads",
+                             "C:\\Users\\ABC\\Desktop",
+                             "C:\\Users\\ABC\\Pictures",
+                             "C:\\Users\\ABC\\Videos",
+                             "C:\\Users\\ABC\\Music",
+                             "C:\\Users\\ABC\\OneDrive"
+                         ],
+    "extensions":  [
+                       {
+                           "extension":  ".py",
+                           "count":  9079,
+                           "bytes":  76152611
+                       },
+                       {
+                           "extension":  "\u003cnone\u003e",
+                           "count":  1285,
+                           "bytes":  11428188
+                       },
+                       {
+                           "extension":  ".tcl",
+                           "count":  252,
+                           "bytes":  1995057
+                       },
+                       {
+                           "extension":  ".pyd",
+                           "count":  200,
+                           "bytes":  91048296
+                       },
+                       {
+                           "extension":  ".msg",
+                           "count":  145,
+                           "bytes":  197188
+                       },
+                       {
+                           "extension":  ".txt",
+                           "count":  124,
+                           "bytes":  626248
+                       },
+                       {
+                           "extension":  ".typed",
+                           "count":  88,
+                           "bytes":  1155
+                       },
+                       {
+                           "extension":  ".enc",
+                           "count":  80,
+                           "bytes":  1536741
+                       },
+                       {
+                           "extension":  ".dll",
+                           "count":  68,
+                           "bytes":  166183880
+                       },
+                       {
+                           "extension":  ".pxd",
+                           "count":  67,
+                           "bytes":  151758
+                       },
+                       {
+                           "extension":  ".proto",
+                           "count":  64,
+                           "bytes":  335667
+                       },
+                       {
+                           "extension":  ".tsx",
+                           "count":  54,
+                           "bytes":  286004
+                       },
+                       {
+                           "extension":  ".c",
+                           "count":  52,
+                           "bytes":  115088
+                       },
+                       {
+                           "extension":  ".xbm",
+                           "count":  50,
+                           "bytes":  25240
+                       },
+                       {
+                           "extension":  ".md",
+                           "count":  47,
+                           "bytes":  162380
+                       },
+                       {
+                           "extension":  ".jinja2",
+                           "count":  38,
+                           "bytes":  136700
+                       },
+                       {
+                           "extension":  ".exe",
+                           "count":  37,
+                           "bytes":  536928616
+                       },
+                       {
+                           "extension":  ".gif",
+                           "count":  36,
+                           "bytes":  158412
+                       },
+                       {
+                           "extension":  ".json",
+                           "count":  35,
+                           "bytes":  476087
+                       },
+                       {
+                           "extension":  ".xpm",
+                           "count":  24,
+                           "bytes":  27588
+                       },
+                       {
+                           "extension":  ".html",
+                           "count":  17,
+                           "bytes":  11267252
+                       },
+                       {
+                           "extension":  ".htm",
+                           "count":  14,
+                           "bytes":  25161
+                       },
+                       {
+                           "extension":  ".wav",
+                           "count":  13,
+                           "bytes":  120420
+                       },
+                       {
+                           "extension":  ".ts",
+                           "count":  10,
+                           "bytes":  38204
+                       },
+                       {
+                           "extension":  ".csc",
+                           "count":  8,
+                           "bytes":  154024
+                       },
+                       {
+                           "extension":  ".pak",
+                           "count":  8,
+                           "bytes":  10380273
+                       },
+                       {
+                           "extension":  ".fs",
+                           "count":  8,
+                           "bytes":  4761
+                       },
+                       {
+                           "extension":  ".cs",
+                           "count":  8,
+                           "bytes":  10220
+                       },
+                       {
+                           "extension":  ".pyx",
+                           "count":  8,
+                           "bytes":  81796
+                       },
+                       {
+                           "extension":  ".mp4",
+                           "count":  7,
+                           "bytes":  18102373
+                       },
+                       {
+                           "extension":  ".fsc",
+                           "count":  6,
+                           "bytes":  10871
+                       },
+                       {
+                           "extension":  ".cfg",
+                           "count":  6,
+                           "bytes":  13283
+                       },
+                       {
+                           "extension":  ".bat",
+                           "count":  6,
+                           "bytes":  7074
+                       },
+                       {
+                           "extension":  ".onnx",
+                           "count":  5,
+                           "bytes":  11007609
+                       },
+                       {
+                           "extension":  ".rst",
+                           "count":  5,
+                           "bytes":  27452
+                       },
+                       {
+                           "extension":  ".log",
+                           "count":  5,
+                           "bytes":  5127
+                       },
+                       {
+                           "extension":  ".asp",
+                           "count":  5,
+                           "bytes":  2194
+                       },
+                       {
+                           "extension":  ".tm",
+                           "count":  5,
+                           "bytes":  275033
+                       },
+                       {
+                           "extension":  ".lib",
+                           "count":  5,
+                           "bytes":  362454
+                       },
+                       {
+                           "extension":  ".gitignore",
+                           "count":  4,
+                           "bytes":  811
+                       },
+                       {
+                           "extension":  ".pys",
+                           "count":  4,
+                           "bytes":  3080
+                       },
+                       {
+                           "extension":  ".css",
+                           "count":  4,
+                           "bytes":  20192
+                       },
+                       {
+                           "extension":  ".js",
+                           "count":  3,
+                           "bytes":  12340
+                       },
+                       {
+                           "extension":  ".bsd",
+                           "count":  3,
+                           "bytes":  4220
+                       },
+                       {
+                           "extension":  ".png",
+                           "count":  3,
+                           "bytes":  110902
+                       },
+                       {
+                           "extension":  ".example",
+                           "count":  3,
+                           "bytes":  1158
+                       },
+                       {
+                           "extension":  ".apache",
+                           "count":  3,
+                           "bytes":  31708
+                       },
+                       {
+                           "extension":  ".pth",
+                           "count":  2,
+                           "bytes":  203
+                       },
+                       {
+                           "extension":  ".sh",
+                           "count":  2,
+                           "bytes":  8523
+                       },
+                       {
+                           "extension":  ".terms",
+                           "count":  2,
+                           "bytes":  4614
+                       },
+                       {
+                           "extension":  ".eps",
+                           "count":  2,
+                           "bytes":  64697
+                       },
+                       {
+                           "extension":  ".vc",
+                           "count":  2,
+                           "bytes":  64660
+                       },
+                       {
+                           "extension":  ".bin",
+                           "count":  2,
+                           "bytes":  1014071
+                       },
+                       {
+                           "extension":  ".pem",
+                           "count":  2,
+                           "bytes":  864017
+                       },
+                       {
+                           "extension":  ".ini",
+                           "count":  2,
+                           "bytes":  537
+                       },
+                       {
+                           "extension":  ".mjs",
+                           "count":  2,
+                           "bytes":  830
+                       },
+                       {
+                           "extension":  ".svg",
+                           "count":  2,
+                           "bytes":  2248
+                       },
+                       {
+                           "extension":  ".ps1",
+                           "count":  2,
+                           "bytes":  11801
+                       },
+                       {
+                           "extension":  ".keep",
+                           "count":  2,
+                           "bytes":  335
+                       },
+                       {
+                           "extension":  ".fish",
+                           "count":  2,
+                           "bytes":  6560
+                       },
+                       {
+                           "extension":  ".dat",
+                           "count":  1,
+                           "bytes":  10464144
+                       },
+                       {
+                           "extension":  ".asar",
+                           "count":  1,
+                           "bytes":  191573065
+                       },
+                       {
+                           "extension":  ".mask",
+                           "count":  1,
+                           "bytes":  985
+                       },
+                       {
+                           "extension":  ".nu",
+                           "count":  1,
+                           "bytes":  3952
+                       },
+                       {
+                           "extension":  "._pth",
+                           "count":  1,
+                           "bytes":  98
+                       },
+                       {
+                           "extension":  ".cat",
+                           "count":  1,
+                           "bytes":  643161
+                       },
+                       {
+                           "extension":  ".cc",
+                           "count":  1,
+                           "bytes":  3533
+                       },
+                       {
+                           "extension":  ".zip",
+                           "count":  1,
+                           "bytes":  4285636
+                       },
+                       {
+                           "extension":  ".empty",
+                           "count":  1,
+                           "bytes":  0
+                       },
+                       {
+                           "extension":  ".nmake",
+                           "count":  1,
+                           "bytes":  87
+                       },
+                       {
+                           "extension":  ".ctypes",
+                           "count":  1,
+                           "bytes":  296
+                       },
+                       {
+                           "extension":  ".csh",
+                           "count":  1,
+                           "bytes":  933
+                       },
+                       {
+                           "extension":  ".mit",
+                           "count":  1,
+                           "bytes":  1046
+                       },
+                       {
+                           "extension":  ".template",
+                           "count":  1,
+                           "bytes":  1855
+                       },
+                       {
+                           "extension":  ".tag",
+                           "count":  1,
+                           "bytes":  43
+                       },
+                       {
+                           "extension":  ".toml",
+                           "count":  1,
+                           "bytes":  9253
+                       },
+                       {
+                           "extension":  ".pc",
+                           "count":  1,
+                           "bytes":  198
+                       },
+                       {
+                           "extension":  ".pxi",
+                           "count":  1,
+                           "bytes":  3460
+                       },
+                       {
+                           "extension":  ".pyw",
+                           "count":  1,
+                           "bytes":  556
+                       },
+                       {
+                           "extension":  ".marker",
+                           "count":  1,
+                           "bytes":  637
+                       },
+                       {
+                           "extension":  ".lgpl",
+                           "count":  1,
+                           "bytes":  26934
+                       },
+                       {
+                           "extension":  ".yml",
+                           "count":  1,
+                           "bytes":  109
+                       },
+                       {
+                           "extension":  ".ppm",
+                           "count":  1,
+                           "bytes":  196623
+                       },
+                       {
+                           "extension":  ".build",
+                           "count":  1,
+                           "bytes":  1747
+                       },
+                       {
+                           "extension":  ".lock",
+                           "count":  1,
+                           "bytes":  0
+                       },
+                       {
+                           "extension":  ".apache2",
+                           "count":  1,
+                           "bytes":  11358
+                       }
+                   ]
+}

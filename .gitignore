@@ -1,0 +1,31 @@
+﻿# Python & Virtual Environment
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets & Environment Variables
+.env
+*.key
+*.pem
+
+# Personal Data, Media & Local Database
+database/
+knowledge_library/
+uploads/
+backups/
+logs/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.pyc
+*.pyo
+temp/
+node_modules/
+c_to_e_frontend_backup_*/
+*.asar
+frontend_reset_backup_*/
+*.exe

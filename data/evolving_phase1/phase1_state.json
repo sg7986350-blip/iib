@@ -1,0 +1,9 @@
+{
+  "agent_name": "Evolving Chat Agent",
+  "model": "qwen2.5:3b",
+  "messages": [],
+  "memories": [],
+  "integrated_modules": [
+    "phase1_chat_memory"
+  ]
+}

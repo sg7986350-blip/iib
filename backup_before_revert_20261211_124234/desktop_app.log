@@ -1,0 +1,134 @@
+2026-12-11 11:51:53,137 [INFO] Launching Stonic AI Desktop App
+2026-12-11 11:51:54,682 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 11:51:55,231 [INFO] Backend is ready.
+2026-12-11 11:51:58,963 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 11:52:04,828 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 11:52:07,849 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 11:52:09,668 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 11:53:02,736 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 11:53:05,749 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:05:31,808 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:05:33,349 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:05:33,874 [INFO] Backend is ready.
+2026-12-11 12:05:40,726 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:05:48,821 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:06:25,467 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:06:25,499 [INFO] Backend already running on http://127.0.0.1:8088
+2026-12-11 12:06:28,715 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:06:32,795 [INFO] Stonic AI Desktop App exited.
+2026-12-11 12:07:21,639 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:07:23,173 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:07:23,714 [INFO] Backend is ready.
+2026-12-11 12:07:31,727 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:10:16,083 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:10:17,627 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:10:18,170 [INFO] Backend is ready.
+2026-12-11 12:10:20,174 [ERROR] evaluate_js error: {'name': 'SyntaxError', 'stack': "SyntaxError: Unexpected token '}'\n    at <anonymous>:4:21", 'message': "Unexpected token '}'"}
+2026-12-11 12:13:23,945 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:13:25,481 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:13:26,020 [INFO] Backend is ready.
+2026-12-11 12:13:28,033 [ERROR] evaluate_js error: {'name': 'SyntaxError', 'stack': "SyntaxError: Unexpected token '}'\n    at <anonymous>:4:21", 'message': "Unexpected token '}'"}
+2026-12-11 12:15:54,802 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:15:56,347 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:15:56,890 [INFO] Backend is ready.
+2026-12-11 12:16:06,699 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:16:13,192 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:16:18,389 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:16:42,139 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:17:58,428 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:17:59,959 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:18:00,472 [INFO] Backend is ready.
+2026-12-11 12:18:04,382 [INFO] DIAG: DOM_PROBE: {"path":"/stonic-raw","rootExists":true,"rootHTMLlen":0,"bodyLen":26}
+2026-12-11 12:18:10,817 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:18:13,045 [INFO] DIAG: DOM_PROBE: {"path":"/","rootExists":false,"rootHTMLlen":-1,"bodyLen":239}
+2026-12-11 12:18:18,383 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:18:21,890 [INFO] DIAG: DOM_PROBE: {"path":"/stonic-raw","rootExists":true,"rootHTMLlen":0,"bodyLen":26}
+2026-12-11 12:20:08,205 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:20:09,741 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:20:10,264 [INFO] Backend is ready.
+2026-12-11 12:20:14,395 [INFO] DIAG: DOM_PROBE: {"path":"/stonic-raw","rootExists":true,"rootHTMLlen":0,"bodyLen":26}
+2026-12-11 12:20:14,894 [INFO] DIAG: SCRIPTS_PROBE: [{"src":"./assets/index-BKPhV3oB.js","type":"module"}]
+2026-12-11 12:20:19,698 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:20:21,925 [INFO] DIAG: DOM_PROBE: {"path":"/","rootExists":false,"rootHTMLlen":-1,"bodyLen":239}
+2026-12-11 12:20:22,431 [INFO] DIAG: SCRIPTS_PROBE: [{"src":"inline","type":""}]
+2026-12-11 12:22:36,280 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:22:37,818 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:22:38,357 [INFO] Backend is ready.
+2026-12-11 12:22:42,442 [INFO] DIAG: DOM_PROBE: {"path":"/stonic-raw","rootExists":true,"rootHTMLlen":0,"bodyHTMLlen":1271,"bodyText":"Stonic AI\nDashboard\nReload"}
+2026-12-11 12:22:42,934 [INFO] DIAG: SCRIPTS_PROBE: [{"src":"./assets/index-BKPhV3oB.js","type":"module"}]
+2026-12-11 12:23:03,597 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:23:05,858 [INFO] DIAG: DOM_PROBE: {"path":"/","rootExists":false,"rootHTMLlen":-1,"bodyHTMLlen":4197,"bodyText":"STONIC AI — PERSONAL DASHBOARD\nInternet: Connected \u2705\nCheck Internet\nStonic Frontend View\nOpen Full Screen\nAI Companion C"}
+2026-12-11 12:23:06,344 [INFO] DIAG: SCRIPTS_PROBE: [{"src":"inline","type":""}]
+2026-12-11 12:25:10,851 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:25:12,397 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:25:12,940 [INFO] Backend is ready.
+2026-12-11 12:25:15,063 [ERROR] evaluate_js error: {'name': 'SyntaxError', 'stack': "SyntaxError: Unexpected identifier 'display'\n    at <anonymous>:4:21", 'message': "Unexpected identifier 'display'"}
+2026-12-11 12:27:14,272 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:27:15,806 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:27:16,347 [INFO] Backend is ready.
+2026-12-11 12:28:24,420 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:28:25,940 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:28:26,474 [INFO] Backend is ready.
+2026-12-11 12:28:38,171 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:28:39,707 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:28:44,555 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:28:48,064 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:28:50,457 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:28:52,380 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:28:53,103 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:28:53,329 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:29:06,211 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:29:07,243 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:29:08,721 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:30:26,751 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:30:28,287 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:30:28,828 [INFO] Backend is ready.
+2026-12-11 12:30:41,997 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:30:42,996 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:31:53,107 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:31:54,652 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:31:55,197 [INFO] Backend is ready.
+2026-12-11 12:32:03,295 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:32:06,196 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:32:08,678 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:32:35,185 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:32:36,722 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:32:37,265 [INFO] Backend is ready.
+2026-12-11 12:32:47,901 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:32:50,513 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:34:36,095 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:34:37,633 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:34:38,154 [INFO] Backend is ready.
+2026-12-11 12:34:45,245 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:34:46,180 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:34:47,279 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:34:49,525 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:34:52,114 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:35:21,533 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:35:22,864 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:35:25,621 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:36:11,962 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:36:13,508 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:36:14,051 [INFO] Backend is ready.
+2026-12-11 12:36:21,600 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:36:24,022 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:36:27,426 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:36:38,954 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:37:32,561 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:37:32,603 [INFO] Backend already running on http://127.0.0.1:8088
+2026-12-11 12:37:42,243 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:37:45,483 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-raw
+2026-12-11 12:38:45,978 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:38:47,524 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:38:48,068 [INFO] Backend is ready.
+2026-12-11 12:38:59,308 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:40:31,866 [INFO] Launching Stonic AI Desktop App
+2026-12-11 12:40:33,411 [INFO] Starting backend: E:\Personal-AI-Agent\app\stonic_dashboard_app.py
+2026-12-11 12:40:33,955 [INFO] Backend is ready.
+2026-12-11 12:40:41,711 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:40:44,672 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:40:52,607 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:40:57,255 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:40:58,711 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen
+2026-12-11 12:40:59,872 [INFO] Navigating internal window to http://127.0.0.1:8088
+2026-12-11 12:41:14,044 [INFO] Navigating internal window to http://127.0.0.1:8088/stonic-fullscreen

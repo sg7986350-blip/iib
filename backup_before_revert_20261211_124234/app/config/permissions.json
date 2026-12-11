@@ -1,0 +1,9 @@
+{
+  "camera_access": false,
+  "microphone_access": false,
+  "screen_capture": false,
+  "mouse_control": false,
+  "keyboard_control": false,
+  "code_modification": false,
+  "internet_research": true
+}

@@ -1,0 +1,29 @@
+﻿SCAN_UTC=2026-12-11T14:40:28.3387933Z
+LIMIT_MAX_FILES=25000 (HIT=False)
+LIMIT_MAX_TOTAL_BYTES=2684354560 (HIT=False)
+DISCOVERED_FILES=12053 | SCANNED_FILES=12053 | SKIPPED_OVER_LIMIT=0
+DISCOVERED_BYTES=1149325701 | SCANNED_BYTES=1149325701
+
+--- [VERIFIED] ENTRY POINT & LAUNCH CANDIDATES (APP SIDE; RUNTIME EXECUTION NOT PROVEN) ---
+ENTRY_CANDIDATE | 190585616 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\Stonic AI.exe
+ENTRY_CANDIDATE | 637 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-gen3.marker
+ENTRY_CANDIDATE | 3435 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-voice\requirements.txt
+ENTRY_CANDIDATE | 22709 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-voice\server.py
+ENTRY_CANDIDATE | 28796 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-voice\stonic_voice\agent_service.py
+ENTRY_CANDIDATE | 3801 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-voice\stonic_voice\bridge.py
+ENTRY_CANDIDATE | 11960 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\stonic-voice\stonic_voice\server_prompt.py
+ENTRY_CANDIDATE | 27586 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\socketserver.py
+ENTRY_CANDIDATE | 36867 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\xmlrpc\server.py
+ENTRY_CANDIDATE | 5171 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\wsgiref\simple_server.py
+ENTRY_CANDIDATE | 11415 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\unittest\main.py
+ENTRY_CANDIDATE | 12134 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\multiprocessing\forkserver.py
+ENTRY_CANDIDATE | 2230 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\multiprocessing\popen_forkserver.py
+ENTRY_CANDIDATE | 11854 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\lib2to3\main.py
+ENTRY_CANDIDATE | 49150 bytes | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\Lib\http\server.py
+ENTRY_CANDIDATE | 387 bytes | C:\Users\ABC\AppData\Roaming\stonic_gen3\logs\staged-updater.log
+
+--- [VERIFIED HEADER / GATED SCHEMA] DATABASE CANDIDATES ---
+DB_CANDIDATE | 120592 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\_sqlite3.pyd
+DB_CANDIDATE | 1618704 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-runtime\python\DLLs\sqlite3.dll
+DB_CANDIDATE | 120600 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\_sqlite3.pyd
+DB_CANDIDATE | 1540888 bytes | WINDOWS_PE_MZ [4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00] | C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\python-embedded\sqlite3.dll

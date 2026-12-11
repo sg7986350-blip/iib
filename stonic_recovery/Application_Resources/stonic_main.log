@@ -1,0 +1,63 @@
+
+--- STONIC MAIN PROCESS LOG START: 12/11/2026, 7:21:37 AM ---
+[2026-12-11T14:21:37.915Z] [INFO] [Stonic Logger] Dynamic file logging started at: C:\Users\ABC\OneDrive\Documents\Stonic Data\stonic_main.log
+[2026-12-11T14:21:37.977Z] [INFO] [Media] stonic-media:// protocol registered.
+[2026-12-11T14:21:37.989Z] [INFO] [DesktopManager] Registering desktop control handlers...
+[2026-12-11T14:21:37.989Z] [INFO] [DesktopManager] ✅ All 8 desktop control handlers registered successfully
+[2026-12-11T14:21:38.028Z] [INFO] [Staged Updater] Initialised; current=3.1.27, automatic=true, feed=https://updates.stonicai.com.
+[2026-12-11T14:21:38.031Z] [INFO] [Staged Updater] Next check in 8s (startup).
+[2026-12-11T14:21:38.035Z] [INFO] [Bootstrap] Created SOUL.md
+[2026-12-11T14:21:38.036Z] [INFO] [Bootstrap] Created default MEMORY.md
+[2026-12-11T14:21:38.036Z] [INFO] [Bootstrap] Stonic data directories ready.
+[2026-12-11T14:21:38.164Z] [INFO] Production server running at http://127.0.0.1:45678
+[2026-12-11T14:21:40.346Z] [INFO] [Main] First paint signal: ready-to-show — background work may start.
+[2026-12-11T14:21:46.036Z] [INFO] [Staged Updater] Checking for updates (startup); current=3.1.27.
+[2026-12-11T14:21:46.721Z] [INFO] [Staged Updater] No newer version (feed 3.1.27, running 3.1.27).
+[2026-12-11T14:21:46.721Z] [INFO] [Staged Updater] Next check in 14400s (periodic).
+[2026-12-11T14:22:31.648Z] [INFO] [Media] Serving bundled media from C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\videos
+[2026-12-11T14:23:42.460Z] [INFO] [Bootstrap] Updated SOUL.md at C:\Users\ABC\OneDrive\Documents\Stonic Data\SOUL.md
+[2026-12-11T14:25:16.530Z] [INFO] [Bootstrap] Updated SOUL.md at C:\Users\ABC\OneDrive\Documents\Stonic Data\SOUL.md
+[2026-12-11T14:25:48.654Z] [INFO] [Shutdown] Started (main-window-close).
+[2026-12-11T14:25:48.716Z] [INFO] [Shutdown] Teardown finished in 63ms; quitting.
+[2026-12-11T14:25:48.716Z] [INFO] [Updater] Synchronous child-process cleanup started (fast).
+[2026-12-11T14:25:48.716Z] [INFO] [Updater] Synchronous child-process cleanup finished.
+
+--- STONIC MAIN PROCESS LOG START: 12/11/2026, 7:47:55 AM ---
+[2026-12-11T14:47:55.265Z] [INFO] [Stonic Logger] Dynamic file logging started at: C:\Users\ABC\OneDrive\Documents\Stonic Data\stonic_main.log
+[2026-12-11T14:47:55.270Z] [INFO] [Media] stonic-media:// protocol registered.
+[2026-12-11T14:47:55.277Z] [INFO] [DesktopManager] Registering desktop control handlers...
+[2026-12-11T14:47:55.278Z] [INFO] [DesktopManager] ✅ All 8 desktop control handlers registered successfully
+[2026-12-11T14:47:55.295Z] [INFO] [Staged Updater] Initialised; current=3.1.27, automatic=true, feed=https://updates.stonicai.com.
+[2026-12-11T14:47:55.296Z] [INFO] [Staged Updater] Next check in 8s (startup).
+[2026-12-11T14:47:55.298Z] [INFO] [Bootstrap] Stonic data directories ready.
+[2026-12-11T14:47:55.345Z] [INFO] Production server running at http://127.0.0.1:45678
+[2026-12-11T14:47:55.667Z] [INFO] [Main] First paint signal: did-finish-load — background work may start.
+[2026-12-11T14:47:56.670Z] [INFO] [Media] Serving bundled media from C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\videos
+[2026-12-11T14:48:03.299Z] [INFO] [Staged Updater] Checking for updates (startup); current=3.1.27.
+[2026-12-11T14:48:04.034Z] [INFO] [Staged Updater] No newer version (feed 3.1.27, running 3.1.27).
+[2026-12-11T14:48:04.035Z] [INFO] [Staged Updater] Next check in 14400s (periodic).
+[2026-12-11T14:49:37.368Z] [INFO] Local auth callback server listening on port 53921
+[2026-12-11T14:49:37.374Z] [INFO] [Stonic][ext-link] open-external-link → https://znefblvroisazgmnlpid.supabase.co/auth/v1/authorize?[redacted]
+[2026-12-11T14:51:33.843Z] [INFO] Local auth callback server listening on port 53921
+[2026-12-11T14:51:33.846Z] [INFO] [Stonic][ext-link] open-external-link → https://znefblvroisazgmnlpid.supabase.co/auth/v1/authorize?[redacted]
+[2026-12-11T14:51:46.158Z] [INFO] [Shutdown] Started (main-window-close).
+[2026-12-11T14:51:46.228Z] [INFO] [Shutdown] Teardown finished in 70ms; quitting.
+[2026-12-11T14:51:46.228Z] [INFO] [Updater] Synchronous child-process cleanup started (fast).
+[2026-12-11T14:51:46.229Z] [INFO] [Updater] Synchronous child-process cleanup finished.
+
+--- STONIC MAIN PROCESS LOG START: 12/11/2026, 8:25:34 AM ---
+[2026-12-11T15:25:34.802Z] [INFO] [Stonic Logger] Dynamic file logging started at: C:\Users\ABC\OneDrive\Documents\Stonic Data\stonic_main.log
+[2026-12-11T15:25:34.807Z] [INFO] [Media] stonic-media:// protocol registered.
+[2026-12-11T15:25:34.815Z] [INFO] [DesktopManager] Registering desktop control handlers...
+[2026-12-11T15:25:34.815Z] [INFO] [DesktopManager] ✅ All 8 desktop control handlers registered successfully
+[2026-12-11T15:25:34.835Z] [INFO] [Staged Updater] Initialised; current=3.1.27, automatic=true, feed=https://updates.stonicai.com.
+[2026-12-11T15:25:34.836Z] [INFO] [Staged Updater] Next check in 8s (startup).
+[2026-12-11T15:25:34.838Z] [INFO] [Bootstrap] Stonic data directories ready.
+[2026-12-11T15:25:34.886Z] [INFO] Production server running at http://127.0.0.1:45678
+[2026-12-11T15:25:35.194Z] [INFO] [Main] First paint signal: did-finish-load — background work may start.
+[2026-12-11T15:25:36.380Z] [INFO] [Media] Serving bundled media from C:\Users\ABC\AppData\Local\Programs\Stonic AI\resources\videos
+[2026-12-11T15:25:42.845Z] [INFO] [Staged Updater] Checking for updates (startup); current=3.1.27.
+[2026-12-11T15:25:43.572Z] [INFO] [Shutdown] Started (main-window-close).
+[2026-12-11T15:25:43.638Z] [INFO] [Shutdown] Teardown finished in 66ms; quitting.
+[2026-12-11T15:25:43.639Z] [INFO] [Updater] Synchronous child-process cleanup started (fast).
+[2026-12-11T15:25:43.639Z] [INFO] [Updater] Synchronous child-process cleanup finished.

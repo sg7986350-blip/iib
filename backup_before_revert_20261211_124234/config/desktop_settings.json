@@ -1,0 +1,10 @@
+{
+  "agent_name": "Personal AI Desktop Agent",
+  "tagline": "Learn • Plan • Audit • Improve (Local-First)",
+  "model": "qwen2.5:3b",
+  "require_approval_for_changes": true,
+  "allow_internet_research": true,
+  "voice_enabled": true,
+  "auto_backup_on_launch": true,
+  "refresh_seconds": 3
+}

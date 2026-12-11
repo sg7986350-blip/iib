@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-12-11T08:15:36",
+  "note_id": 80,
+  "title": "Python Basics",
+  "summary": "Python is a powerful...",
+  "detected_areas": [],
+  "upgrade_suggestions_requiring_approval": [
+    "Saved structured lecture notes & concepts into Knowledge Base; review key takeaways to plan next module."
+  ],
+  "auto_code_edit_allowed": false
+}

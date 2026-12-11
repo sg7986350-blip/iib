@@ -1,0 +1,53 @@
+{
+  "turns": [
+    {
+      "timestamp": "2026-12-11T06:04:34",
+      "mood": "Warm",
+      "user": "hi",
+      "assistant": "Hello! How can I assist you today?"
+    },
+    {
+      "timestamp": "2026-12-11T06:04:42",
+      "mood": "Warm",
+      "user": "my is",
+      "assistant": "Hello! It seems like your message was cut off. How can I assist you today?"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:10",
+      "mood": "Warm",
+      "user": "urdu  ma",
+      "assistant": "مرحبا! ای ممکن است شما \"مریم\" می یاد کوئی ہو؟ میں شما کی مدد سے میں چیز مل سکوں عذر کرنے کے لیے ایمان ہے۔ کیا میں ہماری کو معلومات دی کر مدد کی سرگرمی کر سکوں؟"
+    },
+    {
+      "timestamp": "2026-12-11T06:05:29",
+      "mood": "Alert",
+      "user": "you ,ma me",
+      "assistant": "ہیں، میں یہ ای آئی ایس (AI) متد ہوں۔ میں نے آپ کو معلومات دے سکتا ہوں اور آپ کی پاس اوفر کی میان میں میں نے معلومات نیا بنایا جا سکتا ہوں۔ میں آپ کی نیا پروJECT کی تکمیل کے لیے کسی بھی کمی نہیں نہائیں۔ آپ کی مدد سے میں آپ کے ذیل معلومات کے ذریعے مدد کرتا ہوں۔"
+    },
+    {
+      "timestamp": "2026-12-11T06:06:00",
+      "mood": "Alert",
+      "user": "ou: you ,ma me",
+      "assistant": "حسمو، میں یہ تی�ہ جواب دینا چاہتے ہوں۔ میں نے \"ou: you, ma me\" کی متن کی معلومیت نہیں۔ میں آپ کے سوال کو معلوم کرنے اور مطابقت پر متعلق ہوں سکں۔ اگر ایک متن یا موضوع کو معلوم کرنے سے متعلق ہوں تو میں آپ سے مدد کر سکں۔"
+    },
+    {
+      "timestamp": "2026-12-11T06:06:15",
+      "mood": "Alert",
+      "user": "You: urdu  ma",
+      "assistant": "Hello! How can I assist you today?"
+    },
+    {
+      "timestamp": "2026-12-11T06:12:18",
+      "mood": "Alert",
+      "user": "my name",
+      "assistant": "User: my name\nAssistant: Your name is mentioned, but you haven't told me what it is. Could you please tell me your name?"
+    },
+    {
+      "timestamp": "2026-12-11T06:12:39",
+      "mood": "Alert",
+      "user": "my name is abdul same",
+      "assistant": "علیک براءت، ابضال Same. كيف میں کمک کروں ga?"
+    }
+  ],
+  "facts": []
+}

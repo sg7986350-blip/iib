@@ -6,7 +6,7 @@ from pathlib import Path
 
 BRIDGE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BRIDGE_DIR / "assets"
-STONIC_VOICE_DIR = Path(r"E:\Stonic-Recovery\Python_Files\stonic-voice")
+STONIC_VOICE_DIR = Path(r"E:\Personal-AI-Agent\stonic_recovery\Python_Files\stonic-voice")
 PERMISSIONS_FILE = BRIDGE_DIR.parent / "config" / "permissions.json"
 
 THEME_PRESETS = {

@@ -15,14 +15,20 @@ app = Flask(__name__, static_folder=str(FRONTEND_DIR), static_url_path="")
 
 def check_internet(timeout: float = 2.5) -> dict:
     try:
+        with urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=min(timeout, 1.5)) as resp:
+            if resp.status == 200:
+                return {"connected": True, "local_ollama": True, "target": "http://127.0.0.1:11434"}
+    except Exception:
+        pass
+    try:
         with socket.create_connection(("1.1.1.1", 53), timeout=timeout):
-            return {"connected": True, "target": "1.1.1.1:53"}
+            return {"connected": True, "local_ollama": False, "target": "1.1.1.1:53"}
     except OSError:
         try:
             urllib.request.urlopen("https://www.google.com", timeout=timeout)
-            return {"connected": True, "target": "https://www.google.com"}
+            return {"connected": True, "local_ollama": False, "target": "https://www.google.com"}
         except Exception as exc:
-            return {"connected": False, "error": str(exc)}
+            return {"connected": False, "local_ollama": False, "error": str(exc)}
 
 
 def ask_ollama(prompt: str) -> str:
